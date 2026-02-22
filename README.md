@@ -17,48 +17,29 @@ The objective is to:
 ## 📂 Project Structure
 
     ├── notebook.ipynb
-    ├── historical_data.csv
-    ├── fear_greed_index.csv
     ├── README.md
 
 ------------------------------------------------------------------------
 
 ## ⚙️ Setup Instructions
 
-### 1️⃣ Clone Repository
+### 1️ Clone Repository
 
 ``` bash
-git clone <your-repo-link>
-cd <repo-name>
+git clone https://github.com/mahipal-01/Trader-sentiment-analysis.git
+cd Trader-sentiment-analysis
 ```
 
-### 2️⃣ Create Virtual Environment (Optional)
 
-``` bash
-python -m venv venv
-```
 
-Activate:
 
-**Windows**
-
-``` bash
-venv\Scripts\activate
-```
-
-**Mac/Linux**
-
-``` bash
-source venv/bin/activate
-```
-
-### 3️⃣ Install Dependencies
+### 2 Install Dependencies
 
 ``` bash
 pip install pandas numpy matplotlib seaborn scipy scikit-learn jupyter
 ```
 
-### 4️⃣ Run the Notebook
+### 3 Run the Notebook
 
 ``` bash
 jupyter notebook
@@ -94,5 +75,4 @@ Open `notebook.ipynb` and run all cells sequentially.
 
 ## 👤 Author
 
-Mahipal Meghwal\
-Data Science Intern Candidate
+Mahipal Meghwal
